@@ -1,0 +1,21 @@
+backend:
+  name: github
+  repo: insightcoaching/insightcoaching.bd
+  branch: main
+media_folder: images
+public_folder: /images
+collections:
+  - name: settings
+    label: ওয়েবসাইট সেটিংস
+    files:
+      - name: settings
+        label: Notice, Banner ও Batch-এর সময়
+        file: data/settings.json
+        fields:
+          - { label: উপরের সবুজ বারের Notice, name: notice, widget: string }
+          - { label: Homepage Banner-এর লেখা, name: batch_line, widget: string }
+          - { label: Batch A (সকাল ১ম) সময়, name: time_a, widget: string }
+          - { label: Batch B (সকাল ২য়) সময়, name: time_b, widget: string }
+          - { label: Batch C (বিকাল ১ম) সময়, name: time_c, widget: string }
+          - { label: Batch D (বিকাল ২য়) সময়, name: time_d, widget: string }
+          - { label: Batch E (সোম-বুধ) সময়, name: time_e, widget: string }
